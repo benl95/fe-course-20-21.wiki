@@ -21,7 +21,7 @@ Even though `funkyFunc()` is invoked before it is declared it still outputs `'Fu
 I already told you in the introduction that in the figurative sense hoisting is the act of moving variable and function declarations to the top of your code.
 This isn't exactly what happens under the hood of Javascript. When you run your Javascript code it goes through two phases: the compile phase and the execution phase.
 
-During the compile phase the variable and function declarations are stored in memory. When the compile phase completes it will the execution phase will begin and your code will actually be run. Because variable and function declarations are stored in memory during the compile phase you can invoke a function before you declare it.
+During the compile phase the variable and function declarations are stored in memory. When the compile phase completes the execution phase will begin and your code will actually be run. Because variable and function declarations are stored in memory during the compile phase you can invoke a function before you declare it.
 
 Hoisting only hoists declarations though, and not assignments to variables. Look at the following example:
 

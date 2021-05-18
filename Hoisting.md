@@ -33,7 +33,7 @@ console.log(name) Output: 'Ben'
 
 During the compile phase the var `name` is stored in memory with the value of undefined, when the compile phase is finished the execution phase will begin. During the execution phase Javascript runs through the code line by line. the variable `name` is assigned a value of `'Ben'` before it finally is logged to the console resulting in the output `'Ben'`
 
-Hoisting only hoists declarations though, and not assignments to variables. Look at the following example:
+Hoisting only hoists variable **declarations**, and not assignments. Look at the following example:
 
 ```js
 console.log(hoist) // Outputs: undefined

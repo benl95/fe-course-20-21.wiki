@@ -2,7 +2,7 @@
 
 ### What is hoisting?
 
-In a figurative sense `hoisting` is the act of moving variable and function declaration to the top of your code, like in the following example:
+In a figurative sense `hoisting` is the act of moving variable and function declarations to the top of your code, like in the following example:
 
 ```js
 

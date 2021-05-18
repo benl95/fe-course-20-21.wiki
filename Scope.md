@@ -2,7 +2,7 @@
 
 ### What is scope?
 
-**Scope** is the current context of execution. It manages the the context in which variables and expression are visible or can be referenced.
+Scope is the current context of execution. It manages the the context in which variables and expression are visible or can be referenced.
 In short scope manages variable accessibility. In Javascript there are different kinds of scopes, for example:
 
 **Block scope**

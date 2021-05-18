@@ -4,7 +4,7 @@
 
 **Javascript concepts**
 
-- [Scope]()
+- [Scope](https://github.com/benl95/fe-course-20-21/wiki/Scope)
 - [Hoisting]()
 - [Closure]()
 - [Context]()

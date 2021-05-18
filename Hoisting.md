@@ -15,7 +15,7 @@ function funkyFunc() {
 }
 ```
 
-Even though `funkyFunc()` is invoked before it is declared it still outputs `'Funkyyyyyy'`. This is made possible by hoisting, even though `funkyFunc` is declared after it's invoked the function declaration is moved to the top of the code when it is executed. 
+Even though `funkyFunc()` is invoked before it is declared it still outputs `'Funkyyyyyy'`. This is made possible by hoisting.
 
 I already told you in the introduction that in the figurative sense hoisting is the act of moving variable and function declarations to the top of your code.
 This isn't exactly what happens under the hood of Javascript. When you run your Javascript code it goes through two phases: the compile phase and the execution phase.

@@ -88,6 +88,8 @@ function printLastName() {
 
 And lastly we got `lexical scope`. Lexical scope means that a variable defined outside a function can be accessible inside another function defined after the variable declaration. Lets say we create a function inside a function and try to access the variable in the outer function like in the following example:
 
+**Lexical scopes** 
+
 ```js
 
 function getName() {

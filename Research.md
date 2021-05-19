@@ -17,4 +17,4 @@ An example of Progressive Enhancement in the browser would be the following. Let
 
 ```
 
-The core functionality of specifying how old you are work with only HTML. But we could make the experience more pleasurable with Javascript by creating a slider component to specify how old you are, and use the input text field as a fallback component for when Javascript doesn't work in the browser due to any circumstances.
+The core functionality of specifying how old you are works with only HTML. But we could make the experience more pleasurable with Javascript by creating a slider component to specify how old you are, and use the input text field as a fallback component for when Javascript doesn't work in the browser due to any circumstances.

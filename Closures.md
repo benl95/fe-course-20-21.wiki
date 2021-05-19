@@ -25,7 +25,7 @@ In Javascript it's not possible to declare private variables. But with the conce
 
 Keeping data private is one the use cases closures can be used for. Closures can also be used to create iterators, currying, etc.
 
-The key takeaway is the closures are nested functions which have access to the outer scope.
+The key takeaway is that closures are nested functions which have access to the outer scope.
 
 - [Closures - MDN Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures)
 - [Learn Javascript Closures](https://www.freecodecamp.org/news/learn-javascript-closures-in-n-minutes/)

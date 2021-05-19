@@ -29,4 +29,4 @@ The key takeaway is that closures are nested functions which have access to the 
 
 - [Closures - MDN Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures)
 - [Learn Javascript Closures](https://www.freecodecamp.org/news/learn-javascript-closures-in-n-minutes/)
-- [https://www.codingame.com/playgrounds/6516/closures-in-javascript-for-beginners](https://www.codingame.com/playgrounds/6516/closures-in-javascript-for-beginners)
+- [Closures in Javascript for beginners](https://www.codingame.com/playgrounds/6516/closures-in-javascript-for-beginners)

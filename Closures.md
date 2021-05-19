@@ -19,7 +19,7 @@ myCar() Outputs: 'Look a Ferrari'
 
 ```
 
-In the example above the `printCar` function can access the variables declared in the `car` function. Because the `printCar` function is declared in the lexical environment of the outer function, it has access to its variables. When the execution of the `car` function is done, the scope is not destroyed because making it possible for the inner function to access that variable.
+In the example above the `printCar` function can access the variables declared in the `car` function. Because the `printCar` function is declared in the lexical environment of the outer function, it has access to its variables. When the execution of the `car` function is done, the scope is not destroyed because closure is making it possible for the inner function to access that variable.
 
 In Javascript it's not possible to declare private variables. But with the concept of closures we can declare variables in outer functions that won't be accessible in the global scope but only to its inner function. Working with closures you can ensure that data stays private, without it anyone using your function/library/framework can maliciously manipulate its inner variables.
 

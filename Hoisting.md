@@ -43,5 +43,3 @@ hoist = 'Hoist me bro'
 ```
 
 In this example the variable declaration is stored in memory and given the place holder value `undefined`. It returns `undefined` because because the variable is executed before it is assigned a value, thus resulting in `undefined`
-
-### let and const

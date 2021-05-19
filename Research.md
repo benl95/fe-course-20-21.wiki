@@ -25,4 +25,4 @@ The core functionality of specifying how old you are works with only HTML. But w
 
 _When I have downloaded the dating app, I want to register myself so I can start using the application._
 
-I will be create a form for users to register. The core functionality for this job story is that users can register themselves. For the foundation I will be using HTML only to create a form where users can register. I will Progressively Enhance this form by adding pagination using Javascript. Next I will be use Local Storage to store the answers of users. In case a user leaves the registering process, the answers will be stored and the user can begin where they left off. 
+I will be create a form for users to register. The core functionality for this job story is that users can register themselves. For the foundation I will be using HTML only to create a form where users can register. I will Progressively Enhance this form by adding pagination using Javascript. Next I will use Local Storage to store the answers of users. In case a user leaves the registering process, the answers will be stored and the user can begin where they left off. 

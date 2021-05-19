@@ -1,0 +1,20 @@
+### Progressive Enhancement
+
+Progressive Enhancement is a strategy in web design that puts emphasis on web content first. This strategy revolves around separating the presentation of semantics from the content. The main principle of Progressive Enhancement is by starting with a rock solid foundation that has all the core functionalities, and then adding enhancements on top of that to make the experience more pleasurable for users.
+Using this strategy the core functionalities of an application will be accessible to all web browsers. 
+
+To illustrate the concept of Progressive Enhancement lets look at the following pie:
+
+<img width="800" height="400" src="https://user-images.githubusercontent.com/43675725/118884173-69b70600-b8f6-11eb-9d65-b7f06567b3cd.gif" >
+
+In Progressive Enhancement the base of the pie would represent the HTML and its core functionalities, to make the experience for the user more pleasurable we implement CSS. This would be the second layer. The candles on the pie would represent Javascript to give the most pleasurable experience to the user.
+
+An example of Progressive Enhancement in the browser would be the following. Let's say we have a form with a field input to specify how old you are.
+
+```html
+
+<input type="text" >
+
+```
+
+The core functionality of specifying how old you are work with only HTML. But we could make the experience more pleasurable with Javascript by creating a slider component to specify how old you are, and use the input text field as a fallback component for when Javascript doesn't work in the browser due to any circumstances.

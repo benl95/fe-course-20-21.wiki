@@ -18,3 +18,11 @@ An example of Progressive Enhancement in the browser would be the following. Let
 ```
 
 The core functionality of specifying how old you are works with only HTML. But we could make the experience more pleasurable with Javascript by creating a slider component to specify how old you are, and use the input text field as a fallback component for when Javascript doesn't work in the browser due to any circumstances.
+
+## How I will be using Progressive Enhancement
+
+**Job story**
+
+_When I have downloaded the dating app, I want to register myself so I can start using the application._
+
+I will be create a form for users to register. The core functionality for this job story is that users can register themselves. For the foundation I will be using HTML only to create a form where users can register. I will Progressively Enhance this form by adding pagination using Javascript and using Local Storage so user answers are stored. In case a user leaves the register process the answers will be stored and the user can begin where they left off. 

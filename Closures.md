@@ -23,6 +23,8 @@ In the example above the `printCar` function can access the variables declared i
 
 In Javascript it's not possible to declare private variables. But with the concept of closures we can declare variables in outer functions that won't be accessible in the global scope but only to its inner function. Working with closures you can ensure that data stays private, without it anyone using your function/library/framework can maliciously manipulate its inner variables.
 
+Keeping data private is one the use cases closures can be used for. Closures can also be used to create iterators, currying, etc.
+
 The key takeaway is the closures are nested functions which have access to the outer scope.
 
 - [Closures - MDN Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures)

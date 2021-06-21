@@ -46,7 +46,7 @@ In this example the variable declaration is stored in memory and given the place
 
 APA Sources:
 
-- Hoisting - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2021, 28 april). MDN Web Docs. https://developer.mozilla.org/en-US/docs/Glossary/Hoisting
+- Hoisting - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2021, 28 april). MDN Web Docs. Geraadpleegd op 18 mei 2021, van  https://developer.mozilla.org/en-US/docs/Glossary/Hoisting
 
 Source links:
 

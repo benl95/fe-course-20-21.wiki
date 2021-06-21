@@ -31,9 +31,10 @@ To keep track of all the execution contexts the Javascript engine uses a data st
 
 APA sources:
 
-- Global object - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2021, 19 februari). MDN Web Docs. https://developer.mozilla.org/en-US/docs/Glossary/Global_object
-- Understand the context in javascript. (2020, 23 juli). YouTube. https://www.youtube.com/watch?v=_JMXlGt3OSo
-- Understanding JavaScript Execution Context By Examples. (2020, 30 januari). JavaScript Tutorial. https://www.javascripttutorial.net/javascript-execution-context/
+- Global object - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2021, 19 februari). MDN Web Docs. 
+Geraadpleegd op 18 mei 2021, van https://developer.mozilla.org/en-US/docs/Glossary/Global_object
+- Understand the context in javascript. (2020, 23 juli). YouTube. Geraadpleegd op 18 mei 2021, van https://www.youtube.com/watch?v=_JMXlGt3OSo
+- Understanding JavaScript Execution Context By Examples. (2020, 30 januari). JavaScript Tutorial. Geraadpleegd op 18 mei 2021, vanhttps://www.javascripttutorial.net/javascript-execution-context/
 
 
 Sources links:

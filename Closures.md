@@ -29,8 +29,8 @@ The key takeaway is that closures are nested functions which have access to the 
 
 APA Sources:
 
-- Closures - JavaScript | MDN. (2021, 6 juni). MDN Web Docs. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
-- Bzadough, Y. (2019, 13 oktober). Learn JavaScript Closures in 6 Minutes. FreeCodeCamp.Org. https://www.freecodecamp.org/news/learn-javascript-closures-in-n-minutes/
+- Closures - JavaScript | MDN. (2021, 6 juni). MDN Web Docs. Geraadpleegd op 18 mei 2021, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+- Bzadough, Y. (2019, 13 oktober). Learn JavaScript Closures in 6 Minutes. FreeCodeCamp.Org. Geraadpleegd op 18 mei 2021, van https://www.freecodecamp.org/news/learn-javascript-closures-in-n-minutes/
 - Closures in Javascript for beginners. (z.d.). CodinGame. Geraadpleegd op 18 mei 2021, van https://www.codingame.com/playgrounds/6516/closures-in-javascript-for-beginners
 
 Sources links:

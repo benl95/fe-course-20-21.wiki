@@ -43,3 +43,11 @@ hoist = 'Hoist me bro'
 ```
 
 In this example the variable declaration is stored in memory and given the place holder value `undefined`. It returns `undefined` because because the variable is executed before it is assigned a value, thus resulting in `undefined`
+
+APA Sources:
+
+- Hoisting - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2021, 28 april). MDN Web Docs. https://developer.mozilla.org/en-US/docs/Glossary/Hoisting
+
+Source links:
+
+- [Hoisting](https://developer.mozilla.org/en-US/docs/Glossary/Hoisting)

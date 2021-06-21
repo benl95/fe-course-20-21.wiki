@@ -29,5 +29,5 @@ I will be create a form for users to register. The core functionality for this j
 
 APA Sources: 
 
-- Wikipedia contributors. (2021, 9 juni). Progressive enhancement. Wikipedia. https://en.wikipedia.org/wiki/Progressive_enhancement#:%7E:text=Progressive%20enhancement%20is%20a%20strategy,Internet%20connection%20of%20the%20user.
-- Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+- Wikipedia contributors. (2021, 9 juni). Progressive enhancement. Wikipedia. Geraadpleegd op 18 mei 2021, van https://en.wikipedia.org/wiki/Progressive_enhancement#:%7E:text=Progressive%20enhancement%20is%20a%20strategy,Internet%20connection%20of%20the%20user.
+- Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Smashing Magazine. Geraadpleegd op 18 mei 2021, vanhttps://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/

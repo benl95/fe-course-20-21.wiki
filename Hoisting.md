@@ -50,4 +50,4 @@ APA Sources:
 
 Source links:
 
-- [Hoisting](https://developer.mozilla.org/en-US/docs/Glossary/Hoisting)
+- [MDN Docs - Hoisting](https://developer.mozilla.org/en-US/docs/Glossary/Hoisting)

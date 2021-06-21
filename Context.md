@@ -29,6 +29,15 @@ Instead of creating a global object like in the Global Execution Context the Fun
 
 To keep track of all the execution contexts the Javascript engine uses a data structure named call stack. The Global Execution Context is always at the bottom of the stack and all the new execution context is pushed on top of it. When a function's execution is finished it's execution context is also remove from the stack.
 
+APA sources:
+
+- Global object - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2021, 19 februari). MDN Web Docs. https://developer.mozilla.org/en-US/docs/Glossary/Global_object
+- Understand the context in javascript. (2020, 23 juli). YouTube. https://www.youtube.com/watch?v=_JMXlGt3OSo
+- Understanding JavaScript Execution Context By Examples. (2020, 30 januari). JavaScript Tutorial. https://www.javascripttutorial.net/javascript-execution-context/
+
+
+Sources links:
+
 - [Global object](https://developer.mozilla.org/en-US/docs/Glossary/Global_object)
 - [Understand the context in Javascript](https://www.youtube.com/watch?v=_JMXlGt3OSo)
 - [Understanding Javascript Execution Context](https://www.javascripttutorial.net/javascript-execution-context/)

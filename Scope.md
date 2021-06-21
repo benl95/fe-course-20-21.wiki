@@ -106,8 +106,14 @@ getName() // Outputs: 'Ben Langenberg'
 
 ```
 
-Sources:
+Sources in APA:
+
+- Scope - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2020, 15 september). MDN Web Docs. https://developer.mozilla.org/en-US/docs/Glossary/Scope
+- Pavlutin, D. (2020, 24 april). A Simple Explanation of Scope in JavaScript. Dmitri Pavlutin Blog. https://dmitripavlutin.com/javascript-scope/
+
+Sources links:
 
 - [MDN Docs - Scope](https://developer.mozilla.org/en-US/docs/Glossary/Scope)
 - [A Simple Explanation of Scope in Javascript](https://dmitripavlutin.com/javascript-scope/)
+
 
